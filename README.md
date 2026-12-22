@@ -2,7 +2,7 @@
 
 A complete, reproducible fraud detection system using Neo4j knowledge graphs.
 
-This project accompanies the FreeCodeCamp article: **"How to Detect Financial Fraud Patterns with Knowledge Graphs — A Production Guide"** by Kamal Kishore.
+This project accompanies the FreeCodeCamp article: **"How to Detect Financial Fraud Patterns with Knowledge Graphs — A Production Guide"** by Kamal Kishore and recomputed/executed by Vincent Muiruri.
 
 ## What You'll Build
 
